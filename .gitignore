@@ -1,0 +1,6 @@
+﻿target/
+*.log
+.idea/
+*.iml
+*.mv.db
+*.trace.db
